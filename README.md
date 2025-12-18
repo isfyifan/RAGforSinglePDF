@@ -40,8 +40,8 @@ Tested on LEED v4 BD+C (green building certification) documentation:
 ### Installation
 
 ```bash
-git clone https://github.com/isfyifan/pdf-rag.git
-cd pdf-rag
+git clone https://github.com/isfyifan/RAGforSinglePDF.git
+cd RAGforSinglePDF
 
 # Install dependencies
 pip install .
